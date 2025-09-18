@@ -4,7 +4,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "login": "pnpm exec playwright open --browser=chromium --save-storage=storage-state.json https://www.zhipin.com/",
+    "install:env": "pnpm exec playwright install",
+    "save-state": "pnpm exec playwright open --browser=chromium --save-storage=storage-state.json https://www.zhipin.com/",
     "crawl:frontend": "node src/crawl-bosszhipin.js --query=前端开发"
   },
   "keywords": [],
@@ -15,6 +16,6 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.18.0",
     "@playwright/mcp": "^0.0.37",
-    "playwright": "1.55.0"
+    "playwright": "1.56.0-alpha-2025-09-17"
   }
 }

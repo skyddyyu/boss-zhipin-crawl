@@ -15,8 +15,8 @@ importers:
         specifier: ^0.0.37
         version: 0.0.37
       playwright:
-        specifier: 1.55.0
-        version: 1.55.0
+        specifier: 1.56.0-alpha-2025-09-17
+        version: 1.56.0-alpha-2025-09-17
 
 packages:
 
@@ -268,23 +268,23 @@ packages:
     resolution: {integrity: sha512-ueGLflrrnvwB3xuo/uGob5pd5FN7l0MsLf0Z87o/UQmRtwjvfylfc9MurIxRAWywCYTgrvpXBcqjV4OfCYGCIQ==}
     engines: {node: '>=16.20.0'}
 
-  playwright-core@1.55.0:
-    resolution: {integrity: sha512-GvZs4vU3U5ro2nZpeiwyb0zuFaqb9sUiAJuyrWpcGouD8y9/HLgGbNRjIph7zU9D3hnPaisMl9zG9CgFi/biIg==}
-    engines: {node: '>=18'}
-    hasBin: true
-
   playwright-core@1.56.0-alpha-2025-09-06:
     resolution: {integrity: sha512-B2s/cuqYuu+mT4hIHG8gIOXjCSKh0Np1gJNCp0CrDk/UTLB74gThwXiyPAJU0fADIQH6Dv1glv8ZvKTDVT8Fng==}
     engines: {node: '>=18'}
     hasBin: true
 
-  playwright@1.55.0:
-    resolution: {integrity: sha512-sdCWStblvV1YU909Xqx0DhOjPZE4/5lJsIS84IfN9dAZfcl/CIZ5O8l3o0j7hPMjDvqoTF8ZUcc+i/GL5erstA==}
+  playwright-core@1.56.0-alpha-2025-09-17:
+    resolution: {integrity: sha512-5Mk0sZSbEbYKk9seSO7Rbn4k2XkcQqnKp00nld4enDdxjoyLsBeGghvWAxGmK0Es+WFaBLJp0GOt/gKtj0NW4A==}
     engines: {node: '>=18'}
     hasBin: true
 
   playwright@1.56.0-alpha-2025-09-06:
     resolution: {integrity: sha512-suVjiF5eeUtIqFq5E/5LGgkV0/bRSik87N+M7uLsjPQrKln9QHbZt3cy7Zybicj3ZqTBWWHvpN9b4cnpg6hS0g==}
+    engines: {node: '>=18'}
+    hasBin: true
+
+  playwright@1.56.0-alpha-2025-09-17:
+    resolution: {integrity: sha512-3EvJPE+iMxHo9pm5vgcBRlfxHWw4qNxJBLqPiNQIJiigYBd4TF/1h5Zqk/EJd9VB4eI60t+N8W5jXQSlu3D18w==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -661,19 +661,19 @@ snapshots:
 
   pkce-challenge@5.0.0: {}
 
-  playwright-core@1.55.0: {}
-
   playwright-core@1.56.0-alpha-2025-09-06: {}
 
-  playwright@1.55.0:
-    dependencies:
-      playwright-core: 1.55.0
-    optionalDependencies:
-      fsevents: 2.3.2
+  playwright-core@1.56.0-alpha-2025-09-17: {}
 
   playwright@1.56.0-alpha-2025-09-06:
     dependencies:
       playwright-core: 1.56.0-alpha-2025-09-06
+    optionalDependencies:
+      fsevents: 2.3.2
+
+  playwright@1.56.0-alpha-2025-09-17:
+    dependencies:
+      playwright-core: 1.56.0-alpha-2025-09-17
     optionalDependencies:
       fsevents: 2.3.2
 
