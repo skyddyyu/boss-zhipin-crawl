@@ -1,4 +1,4 @@
-# BOSS 直聘爬虫脚本
+# BOSS 直聘 信息采集 Crawl脚本
 
 本仓库包含一个基于 Playwright MCP 的 BOSS 直聘招聘信息采集脚本 `src/crawl-bosszhipin.js`。脚本会驱动 Chromium 浏览器模拟真实用户行为（含滚动与停顿），抓取职位卡片信息并输出到 `data/` 目录下的 CSV 文件。
 
@@ -12,7 +12,7 @@
    ```
 3. **浏览器缓存路径（可选）**：脚本会自动把 `PLAYWRIGHT_BROWSERS_PATH` 设置到 `~/Library/Caches/ms-playwright`（macOS）。如需自定义，可提前设置该环境变量。
 4. **登录态（可选但强烈推荐）**：
-   - 执行 `pnpm run login`（内部等价于下方命令）启动带存储导出的浏览器并完成手动登录：
+   - 执行 `pnpm run save-state`（内部等价于下方命令）启动带存储导出的浏览器并完成手动登录：
      ```bash
      pnpm exec playwright open --browser=chromium --save-storage=storage-state.json https://www.zhipin.com/
      ```
