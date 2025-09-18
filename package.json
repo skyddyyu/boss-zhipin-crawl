@@ -1,0 +1,20 @@
+{
+  "name": "boss-zhipin-crawl",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "login": "pnpm exec playwright open --browser=chromium --save-storage=storage-state.json https://www.zhipin.com/",
+    "crawl:frontend": "node src/crawl-bosszhipin.js --query=前端开发"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "packageManager": "pnpm@10.15.0+sha512.486ebc259d3e999a4e8691ce03b5cac4a71cbeca39372a9b762cb500cfdf0873e2cb16abe3d951b1ee2cf012503f027b98b6584e4df22524e0c7450d9ec7aa7b",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "@playwright/mcp": "^0.0.37",
+    "playwright": "1.55.0"
+  }
+}

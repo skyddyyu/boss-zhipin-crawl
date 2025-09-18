@@ -1,0 +1,13 @@
+# 忽略node依赖
+node_modules
+.pnpm-store
+
+# Playwright相关
+.mcp-profiles
+
+.DS_Store
+
+# 忽略爬取数据
+data
+# 忽略登录态
+storage-state.json
